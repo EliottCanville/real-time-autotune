@@ -1,89 +1,25 @@
 # macOS
 .DS_Store
-.AppleDouble
-.LSOverride
-._*
 
-# Compiled Object files
+# Compilation
+build/
 *.o
-*.obj
-*.ko
-*.elf
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-a.out
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-*.so
-*.so.*
-*.dylib
+# Sorties d'exécution (dumps, figures et .wav générés) ; seuls les signaux de data/ sont versionnés
+out/
+*.bin
+!data/*.bin
+*.wav
+/*.png
 
 # Python
+.venv/
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-ENV/
-.venv
-pip-log.txt
 
-# Build directories
-build/
-dist/
-*.egg-info/
-cmake-build-*/
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
+# Archive locale de l'historique du projet (non publiée)
+archive/
 
-# Audio output files (but keep audio_files/ contents)
-dump_out
-dump_out.wav
-*.bin
-*.wav
-# Exception: keep test audio files
-!audio_files/*.bin
-!audio_files/*.wav
-
-# IDE
+# Outils locaux
+.claude/
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
-
-# Autotools
-autom4te.cache/
-config.log
-config.status
-.deps/
-.libs/
-*.lo
-*.la
-libtool
-
-# RtAudio build artifacts (if built locally)
-rtaudio-*/build/
-rtaudio-*/Makefile
-rtaudio-*/config.h
-rtaudio-*/rtaudio-config
-rtaudio-*/.libs/
-
-# Logs and temporary files
-*.log
-*.tmp
-*.temp
